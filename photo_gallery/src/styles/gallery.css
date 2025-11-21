@@ -1,0 +1,122 @@
+/* Fundal pentru întreaga pagină */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #e0e0e0 0%, #b0b0b0 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+
+/* Containerul galeriei */
+.galerie-container {
+    background: rgba(255, 255, 255, 0.9); /* alb semi-transparent */
+    border-radius: 12px;
+    padding: 24px;
+    margin: 32px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    max-width: 1200px;
+    width: 100%;
+}
+
+/* Titlu */
+.galerie-titlu {
+    text-align: center;
+    font-size: 2rem;
+    color: #333;
+    margin-bottom: 24px;
+}
+
+/* Butoane */
+.buton {
+    background-color: #b0b0b0;
+    color: black;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    margin: 2px 2px;
+}
+
+.buton:hover {
+    background-color: #4a4a4a;
+    color: #fff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    transform: translateY(-2px);
+}
+
+
+.butoane{
+    display: flex;
+    justify-content: center;
+}
+
+/* Modal */
+.modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modal-content {
+    background: white;
+    border-radius: 12px;
+    padding: 16px;
+    max-width: 900px;
+    width: 90%;
+    display: flex;
+    gap: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.modal-preview img {
+    max-width: 100%;
+    border-radius: 8px;
+}
+
+/* Controale filtre */
+.modal-controls label {
+    display: block;
+    margin-bottom: 12px;
+    font-weight: 500;
+    color: black;
+}
+.modal-controls input[type="range"] {
+    width: 100%;
+}
+
+/* Galerie grid */
+.galerie-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    gap: 12px;
+}
+
+.galerie-item {
+    background: #fff;
+    border-radius: 8px;
+    padding: 8px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    color:black;
+}
+
+.galerie-item img {
+    width: 100%;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.ascuns{
+    display:none;
+}
